@@ -18,8 +18,9 @@
 	--shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
 	--max: 1120px;
 	--nav-h: 64px;
-	--font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-	--mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+	--font: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+	--heading: "Space Grotesk", var(--font);
 	color-scheme: dark;
 }
 
@@ -43,7 +44,7 @@ body {
 }
 
 img, svg { display: block; max-width: 100%; }
-h1, h2, h3 { line-height: 1.25; margin: 0; color: var(--text); }
+h1, h2, h3 { line-height: 1.25; margin: 0; color: var(--text); font-family: var(--heading); }
 p { margin: 0 0 1em; }
 ul, ol { margin: 0; padding: 0; }
 a { color: var(--accent); text-decoration: none; }
@@ -129,6 +130,7 @@ strong { color: var(--text); font-weight: 600; }
 	letter-spacing: -0.01em;
 }
 .brand:hover { color: var(--text); }
+.brand-name { font-family: var(--heading); }
 .brand-mark {
 	display: grid;
 	place-items: center;
@@ -290,7 +292,7 @@ strong { color: var(--text); font-weight: 600; }
 }
 .hero h1 {
 	font-size: clamp(2.3rem, 7vw, 3.8rem);
-	font-weight: 800;
+	font-weight: 700;
 	letter-spacing: -0.03em;
 	background: linear-gradient(120deg, #f1f7fa 30%, var(--accent-strong) 70%, var(--blue));
 	-webkit-background-clip: text;
@@ -327,8 +329,8 @@ strong { color: var(--text); font-weight: 600; }
 
 @media (min-width: 900px) {
 	.hero { padding: 112px 0 120px; }
-	.hero-inner { flex-direction: row; text-align: left; gap: 56px; justify-content: center; }
-	.avatar { width: 200px; height: 200px; }
+	.hero-inner { flex-direction: row; text-align: left; gap: 56px; justify-content: center; align-items: flex-start; }
+	.avatar { width: 200px; height: 200px; margin-top: 18px; }
 	.hero-tagline { margin-left: 0; }
 	.hero-actions { justify-content: flex-start; }
 }
