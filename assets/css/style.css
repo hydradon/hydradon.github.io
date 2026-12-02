@@ -527,18 +527,18 @@ strong { color: var(--text); font-weight: 600; }
 	transition: border-color .2s, transform .2s;
 }
 .project:hover { border-color: rgba(52, 211, 153, 0.35); transform: translateY(-3px); }
-.project h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; }
-.project-main > p { color: var(--text-2); font-size: 15px; }
+.project h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; }
+.project-main > p { color: var(--text-2); font-size: 16px; }
 .project-main > p:last-child { margin-bottom: 0; }
 .citation {
 	padding: 12px 14px;
-	font-size: 13.5px !important;
+	font-size: 15px !important;
 	font-style: normal;
 	border-left: 2px solid var(--blue);
 	background: var(--blue-soft);
 	border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
-.citation-label { display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+.citation-label { display: block; margin-bottom: 4px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
 .citation strong { color: var(--text); }
 .citation-title { color: var(--text); }
 .citation em { font-style: italic; }
