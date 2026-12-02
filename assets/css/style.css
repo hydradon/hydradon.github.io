@@ -18,7 +18,7 @@
 	--shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
 	--max: 1120px;
 	--nav-h: 64px;
-	--font: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--font: "Chakra Petch", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 	--mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 	--heading: "Space Grotesk", var(--font);
 	color-scheme: dark;
@@ -501,26 +501,22 @@ strong { color: var(--text); font-weight: 600; }
 .hl { color: var(--accent-strong); }
 
 /* Education */
-.edu-grid { display: grid; gap: 24px; }
-@media (min-width: 900px) { .edu-grid { grid-template-columns: 1fr 1fr; } }
-.edu { padding: 26px; }
-.edu .bullets { margin-bottom: 0; }
+.edu-grid { display: grid; gap: 20px; }
+.edu { display: flex; align-items: flex-start; gap: 18px; padding: 24px 26px; }
+.edu-body { flex: 1; min-width: 0; }
+.edu .bullets { margin: 14px 0 0; }
 .edu-icon {
+	flex-shrink: 0;
 	width: 40px; height: 40px;
 	padding: 8px;
-	margin-bottom: 16px;
 	border-radius: 10px;
 	color: var(--accent);
 	background: var(--accent-soft);
 }
 .edu h3 { font-size: 1.12rem; font-weight: 700; }
-.meta-line { margin: 6px 0 16px; font-size: 13px; color: var(--muted); }
-.edu-minor { display: flex; align-items: center; gap: 18px; padding: 20px 26px; }
-.edu-minor .edu-icon { margin-bottom: 0; flex-shrink: 0; }
-.edu-minor .meta-line { margin-bottom: 0; }
+.meta-line { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
 .edu .meta-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; line-height: 1.4; }
 .edu-loc { display: inline-flex; align-items: center; gap: 5px; }
-@media (min-width: 900px) { .edu-minor { grid-column: 1 / -1; } }
 
 /* Projects */
 .project-list { display: grid; gap: 24px; }
